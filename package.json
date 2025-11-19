@@ -1,0 +1,36 @@
+{
+  "name": "blockchain-insurance-claim-system",
+  "version": "1.0.0",
+  "description": "Blockchain-Based Decentralized Insurance Claim System using DIDs & Verifiable Credentials",
+  "main": "index.js",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "deploy:optimism": "hardhat run scripts/deploy.js --network optimism",
+    "deploy:local": "hardhat run scripts/deploy.js --network localhost",
+    "node": "hardhat node",
+    "backend": "node backend/server.js",
+    "frontend": "cd frontend && npm start"
+  },
+  "keywords": [
+    "blockchain",
+    "insurance",
+    "DID",
+    "verifiable-credentials",
+    "IPFS"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "ethers": "^6.8.0",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "@nomicfoundation/hardhat-verify": "^2.0.0",
+    "hardhat": "^2.19.0",
+    "chai": "^4.3.10",
+    "@types/node": "^20.9.0"
+  }
+}
+

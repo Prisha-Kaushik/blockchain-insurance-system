@@ -1,0 +1,25 @@
+🧪 TEST ENVIRONMENT - HARDHAT LOCAL NETWORK
+
+This is a TEST environment using TEST ETH only (not real ETH).
+
+To get test accounts:
+1. Check the terminal where "npx hardhat node" is running
+2. You'll see 20 accounts, each with 10,000 test ETH
+3. Copy a private key and import it into MetaMask
+
+Example test accounts (standard Hardhat accounts):
+- Account #0: 0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266
+- Account #1: 0x70997970C51812dc3A010C7d01b50e0d17dc79C8
+- Account #2: 0x3C44CdDdB6a900fa2b585dd299e03d12FA4293BC
+
+Each account has 10,000 test ETH.
+
+Network Details:
+- Network Name: Hardhat Local
+- Chain ID: 31337
+- RPC URL: http://127.0.0.1:8545
+- Currency: Test ETH (not real)
+
+✅ All transactions use TEST ETH only
+✅ No real money involved
+✅ Safe to experiment
